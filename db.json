@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Manager",
+      "email": "manager@test.com",
+      "password": "123456",
+      "role": "manager"
+    },
+    {
+      "id": 2,
+      "name": "Collaborator",
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesign",
+      "description": "Rediseño del sitio web corporativo",
+      "status": "In Progress",
+      "assignedTo": 2,
+      "createdAt": "2025-01-15",
+      "responsible": "Collaborator"
+    },
+    {
+      "id": 2,
+      "name": "App Mobile",
+      "description": "Desarrollo de app para clientes",
+      "status": "Active",
+      "assignedTo": 2,
+      "createdAt": "2025-02-10",
+      "responsible": "Collaborator"
+    },
+    {
+      "id": 3,
+      "name": "Dashboard Admin",
+      "description": "Panel de administración interno",
+      "status": "Completed",
+      "assignedTo": 1,
+      "createdAt": "2025-03-01",
+      "responsible": "Manager"
+    }
+  ]
+}
